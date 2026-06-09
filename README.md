@@ -23,7 +23,8 @@ I build **hardware and wireless systems** at the intersection of telecommunicati
 - 🌱 Qualcomm Certified in **5G Wireless Technologies**
 - 👯 Co-Founder of **Nuke Labs** — STEM education & drone tech
 - 🤝 NASA Space Apps Challenge **Global Evaluation Qualifier**
-- 💬 Ask me about **5G, ESP32, UAVs, DSP, Embedded C**
+- 💬 Ask me about **5G, ESP32, STM32, UAVs, DSP, Embedded C, AI-Augmented Development**
+- 🤖 Expert in **AI Agent-Enabled Development** (opencode, Antigravity) — maximizing output with minimal resources
 - 📍 Thiruvananthapuram, Kerala
 
 ---
@@ -36,14 +37,33 @@ I build **hardware and wireless systems** at the intersection of telecommunicati
 | 5G NR (gNB, AMF, SMF, UPF, MEC) | ⚡⚡⚡⚡⚡ |
 | Wireless Telemetry / OTA Testing | ⚡⚡⚡⚡ |
 | Antenna Fundamentals, MIMO, Beamforming | ⚡⚡⚡⚡ |
+| LoRa Mesh, SX1278, ESP-NOW | ⚡⚡⚡⚡ |
 
 ### Embedded Systems
 | Technology | Proficiency |
 |------------|-------------|
-| ESP32, Arduino | ⚡⚡⚡⚡⚡ |
+| ESP32, STM32, Arduino | ⚡⚡⚡⚡⚡ |
 | UART, SPI, I2C, PWM | ⚡⚡⚡⚡⚡ |
 | ESP-NOW, PID Control, Flight Control | ⚡⚡⚡⚡⚡ |
+| GRBL / G-Code, ESPHome | ⚡⚡⚡⚡ |
 | IMU (MPU6050), Sensor Fusion | ⚡⚡⚡⚡ |
+| KiCad PCB Design | ⚡⚡⚡ |
+
+### ML & Signal Processing
+| Technology | Proficiency |
+|------------|-------------|
+| FFT, CFAR Detection, Doppler Processing | ⚡⚡⚡⚡⚡ |
+| Digital Filtering, Sensor Fusion | ⚡⚡⚡⚡⚡ |
+| TinyML, TensorFlow / Keras | ⚡⚡⚡⚡ |
+| Range-Doppler Analysis | ⚡⚡⚡⚡ |
+
+### AI-Augmented Development
+| Technology | Proficiency |
+|------------|-------------|
+| opencode, Antigravity, Claude (expert) | ⚡⚡⚡⚡⚡ |
+| GitHub Flow / Issue-Based Task Management | ⚡⚡⚡⚡⚡ |
+| Validation-Driven Closed-Loop Development | ⚡⚡⚡⚡ |
+| Firmware & Software Agent Automation | ⚡⚡⚡⚡⚡ |
 
 ### Programming & Tools
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -51,9 +71,12 @@ I build **hardware and wireless systems** at the intersection of telecommunicati
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Embedded C](https://img.shields.io/badge/Embedded%20C-1F1F1F?style=for-the-badge&logo=microchip&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
 ![LTspice](https://img.shields.io/badge/LTspice-009900?style=for-the-badge&logo=analog&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-47A141?style=for-the-badge&logo=latex&logoColor=white)
 
 ---
 
@@ -63,7 +86,10 @@ I build **hardware and wireless systems** at the intersection of telecommunicati
 |---------|-------------|------------|
 | 🚁 **ESP32 Flight Controller** | Custom drone FC with MPU6050 IMU, PID stabilization, PWM-based ESC control | ESP32, MPU6050, PID |
 | 📡 **DIY Radio Transmitter** | Low-latency RC control via ESP-NOW protocol | ESP-NOW, ESP32 |
-| 🤖 **Radar-Based Human Detection Rover** | Search-and-rescue rover with radar sensing & obstacle avoidance | Radar DSP, Embedded C |
+| 🤖 **Radar-Based Human Detection Rover** | Search-and-rescue rover with radar sensing & obstacle avoidance | Radar DSP, Embedded C, STM32 |
+| 🖨️ **SCARA Pen Plotter** | SCARA robot arm with GRBL firmware, Flask server, web UI | GRBL, Flask, C, Python |
+| 📊 **Radar Live UI** | Real-time radar visualization for RD03D sensor with tkinter & SSE | Python, tkinter, SSE |
+| 🧠 **LD2450 TinyML Classifier** | Edge ML pipeline: Keras model → ESP32 deployment → ESP-NOW dashboard | TinyML, TensorFlow, ESP32 |
 | 🌍 **Planetary Seismic Detection** | DSP pipeline for seismic signal extraction & classification | Python, DSP |
 | 📶 **5G Testbed @ IIST** | Live 5G NR infrastructure, MEC monitoring pipelines | 5G NR, MEC |
 
